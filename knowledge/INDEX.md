@@ -1,5 +1,5 @@
 ---
-updated_at: "2026-09-04"
+updated_at: "2026-09-08"
 scope: shared-sanitized
 ---
 
@@ -33,7 +33,7 @@ scope: shared-sanitized
 ## 学习与来源
 
 - [候选洞见](learning/candidates.md)
-- [每周复盘](learning/weekly/2026-W34.md)
+- [每周复盘](learning/weekly/2026-W36.md)
 - [公开视频来源笔记](douyin/)
 - [Skill 与工具清单](../skills-manifest.md)
 
@@ -49,6 +49,8 @@ scope: shared-sanitized
 - Skill 是否可调用以当前机器实际发现的技能列表为准。
 
 ## 最近更新
+
+- 2026-09-08：新增 Craft Website 完整来源和 C-047，补充网站/UI 从需求、设计方向与设计系统到跨端视觉 QA 的闭环及反模板门；未取得该视频名称对应的官方实现，不能作为已安装能力。
 
 - 2026-09-04：新增 Awesome DESIGN.md、六种旅行照片海报风格与 ELI5 图文三条完整来源；新增 C-044 至 C-046，更新 AI 设计主题并建立一页式可视化解释主题。`awesome-design-md` 是参考资料库，ELI5 是未取得官方身份的自定义草案；接收者应按本机可用状态选择或创建能力。
 - 2026-09-03：新增 AnySearch 完整来源、Agent 搜索基础设施与证据路由，以及 C-042、C-043；记录通用/垂直/批量搜索、Skill/MCP/API、正文提取、敏感查询和一手来源复核边界。
