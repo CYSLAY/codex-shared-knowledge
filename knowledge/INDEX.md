@@ -18,6 +18,7 @@ scope: shared-sanitized
 - [多格式文档转 Markdown 与知识摄取](02_active/topics/document-to-markdown-ingestion.md)
 - [AI 视频镜头配方与动效选择](02_active/topics/ai-video-motion-recipes.md)
 - [AI 演示文稿的可编辑性与职场验收](02_active/topics/ai-presentations-and-editability.md)
+- [原生 iOS App 的数据保护与交付验收](02_active/topics/native-ios-app-delivery.md)
 - [本地优先、同步与防丢数](02_active/topics/local-first-data-safety.md)
 - [AI 生产系统的状态机、证据与人工确认](02_active/topics/ai-production-state-machines.md)
 - [交付状态与验收门](02_active/topics/delivery-and-acceptance-gates.md)
@@ -49,6 +50,8 @@ scope: shared-sanitized
 - Skill 是否可调用以当前机器实际发现的技能列表为准。
 
 ## 最近更新
+
+- 2026-09-08：新增原生 iOS 数据保护与交付验收主题及 C-048，沉淀真机探针、数据恢复演练、风险匹配验证与分层交付证据；外部 Skill 未安装且许可证未显示。
 
 - 2026-09-08：新增 Craft Website 完整来源和 C-047，补充网站/UI 从需求、设计方向与设计系统到跨端视觉 QA 的闭环及反模板门；未取得该视频名称对应的官方实现，不能作为已安装能力。
 
