@@ -1,7 +1,7 @@
 ---
 type: topic
 tags: [ai, presentations, pptx, editability, skill]
-updated_at: "2026-08-23"
+updated_at: "2026-11-29"
 ---
 
 # AI 演示文稿的可编辑性与职场验收
@@ -37,6 +37,8 @@ PPT-Master 的官方资料与 4.8.0 工作流已经过来源环境核验；在�
 
 Dashi PPT 官方仓库已经核验。它适合希望在浏览器控制台中修改布局、模块、图表、配色与页面重点，再导出 HTML/PDF/PPTX 的职场型场景；不适合逐像素自由定制。当前仓库要求 Node.js 20+，导出还需 Chrome/Chromium/Edge，并有 AGPL-3.0 与导出引擎专有许可边界。需要实际使用时，应先检查当前机器上 Dashi PPT 与 PPT-Master 的可用状态，再根据任务明确选择唯一工作流。
 
+Lark Slides 的官方文档介绍，它支持从空白、模板或 PPTX 创建在线演示，使用母版与布局、共享协作，并导出 PPTX 或 PDF。适合需要在线协作的场景；导出文件的原生对象深度和目标软件兼容性仍须实测，使用前应核验账号及组织权限。这里记录的是产品能力，不代表接收者已安装相关 Skill。
+
 ## CyberPPT 使用判断
 
 - 官方仓库：<https://github.com/crazyykhllc-bit/CyberPPT>，MIT 许可。
@@ -56,3 +58,5 @@ Dashi PPT 官方仓库已经核验。它适合希望在浏览器控制台中修�
 - [CyberPPT：从数据材料到高密度可编辑咨询式 PPT](../../douyin/7664851387284897529.md)
 - [CyberPPT 官方仓库](https://github.com/crazyykhllc-bit/CyberPPT)
 - [CyberPPT 官方 Skill](https://github.com/crazyykhllc-bit/CyberPPT/blob/main/SKILL.md)
+- [Lark Slides 官方入门文档](https://www.larksuite.com/hc/en-US/articles/052048369670-get-started-with-slides)
+- [Lark Slides 母版与布局](https://www.larksuite.com/hc/en-US/articles/654564447124-set-the-slide-master-and-layout)
