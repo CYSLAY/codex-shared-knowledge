@@ -1,7 +1,7 @@
 ---
 type: topic
 tags: [document-ingestion, markdown, agent-skill, rag]
-updated_at: "2026-08-19"
+updated_at: "2026-11-29"
 ---
 
 # 多格式文档转 Markdown 与知识摄取
@@ -22,7 +22,8 @@ updated_at: "2026-08-19"
 
 - 官方仓库和 Skill 已核验，支持 Word、PowerPoint、Excel、OpenDocument、RTF、EPUB、CSV 和文本型 PDF 转 GitHub-Flavored Markdown。
 - 触发：当前能力不能直接稳定读取上述格式，或需要批量规范化后进入检索/RAG/知识库。
-- 不触发：扫描件 OCR、像素级还原、PPT 动画、Excel 公式执行或原生图表编辑。
+- 不触发：需要严格离线处理的扫描件 OCR、像素级还原、PPT 动画、Excel 公式执行或原生图表编辑。
+- OCR 边界：官方 Skill 提供的 `--ocr hosted` 会把需要识别的内容发送到 Firecrawl Parse，不属于纯本地处理；使用前应核验数据条款并获得授权。
 - 当前状态：官方 `convert-documents-to-markdown` Skill 与 AnyDoc 路线已经过来源环境核验。接收者机器必须在使用前检查 Skill、Node.js、包管理器及 AnyDoc CLI 的实际可用状态；未安装时不得声称已调用，可在用户授权后按官方路线安装或临时执行并完成健康检查。
 
 ## 来源

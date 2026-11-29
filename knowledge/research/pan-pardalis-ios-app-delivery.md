@@ -2,7 +2,9 @@
 type: external-repository-note
 source: "https://github.com/pan16334023-art/pan-pardalis"
 read_at: "2026-09-08"
-status: "read-not-installed"
+status: "source-reviewed"
+content_status: "complete"
+source_environment_status: "read-not-installed"
 scope: shared-sanitized
 ---
 
@@ -19,5 +21,5 @@ scope: shared-sanitized
 
 ## 边界
 
-- 这是单一项目经验，未安装或运行其中 Skill；仓库页面未显示许可证，不能据此复制、再分发或安装内容。
+- 这是单一项目经验；来源环境状态（2026-09-08 处理时）：未安装或运行其中 Skill。仓库页面未显示许可证，不能据此复制、再分发或安装内容；接收者需自行核验许可与可用性。
 - Apple 政策、账号资格、签名期限和设备能力需在具体项目中核验。
