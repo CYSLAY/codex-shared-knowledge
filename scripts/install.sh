@@ -53,7 +53,7 @@ Shared knowledge index: `{index_file}`
 - A recorded Skill may be called only when it is actually available in the current environment.
 {end}"""
 
-output = (existing + "\n\n" + block).strip() + "\n"
+output = (existing.rstrip() + "\n\n" + block).strip() + "\n"
 agents_file.write_text(output, encoding="utf-8")
 print(f"Installed shared knowledge entry in {agents_file}")
 print(f"Index: {index_file}")
