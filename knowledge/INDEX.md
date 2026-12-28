@@ -1,5 +1,5 @@
 ---
-updated_at: "2026-11-29"
+updated_at: "2026-12-29"
 scope: shared-sanitized
 ---
 
@@ -11,7 +11,7 @@ scope: shared-sanitized
 
 - [Agent 搜索基础设施与证据路由](02_active/topics/agent-search-infrastructure.md)
 - [Codex 知识工作流与外部记忆](02_active/topics/codex-knowledge-workflows.md)
-- [AI 设计语言与 Skill 化](02_active/topics/ai-design-skills.md)
+- [AI 设计语言与 Skill 化](02_active/topics/ai-design-skills.md)，包含小尺寸地图角色的取舍与验收。
 - [一页式可视化解释与 ELI5](02_active/topics/visual-explanation-patterns.md)
 - [AI 编码的最小正确实现与过度工程门禁](02_active/topics/ai-coding-minimalism.md)
 - [AI 科研绘图的可编辑性与证据边界](02_active/topics/ai-research-visualization.md)
