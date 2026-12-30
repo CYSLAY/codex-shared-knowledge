@@ -1,5 +1,5 @@
 ---
-updated_at: "2026-12-29"
+updated_at: "2026-12-30"
 scope: shared-sanitized
 ---
 
@@ -50,6 +50,8 @@ scope: shared-sanitized
 - Skill 是否可调用以当前机器实际发现的技能列表为准。
 
 ## 最近更新
+
+- 2026-12-30 新增 [从参考图到定稿](02_active/topics/ai-design-skills.md#从参考图到定稿)，按用途找图、比较不同构图并择优整合，见 C-055。
 
 - 2026-12-29 新增 [自动同步列表的时间与顺序](02_active/topics/local-first-data-safety.md)，区分检查、内容更新和个人操作，见 C-054。
 
